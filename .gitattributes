@@ -1,0 +1,11 @@
+﻿* text=auto eol=lf
+
+*.ms14  binary
+*.ms13  binary
+*.ms12  binary
+*.ms11  binary
+*.ewb   binary
+*.ewprj binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
